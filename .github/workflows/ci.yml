@@ -22,7 +22,7 @@ jobs:
       # cpal links ALSA on Linux; clippy needs the headers to type-check audio-io.
       - run: sudo apt-get update && sudo apt-get install -y libasound2-dev
       - uses: jdx/mise-action@v5
-      - uses: j178/prek-action@7b101f8338a08d2bd6fdb3625e4e7692428763a3 # v3.1.1
+      - uses: j178/prek-action@a823005f58e444f53aa44082571ac2cc45c38a87 # v3.1.3
 
   test:
     permissions:
